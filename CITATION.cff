@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Rational chi-subgroups of finite simple groups: code and data"
+authors:
+  - family-names: Dabbaghian
+    given-names: Vahid
+    affiliation: "British Columbia Institute of Technology (BCIT); ItemGroup"
+    email: vdabbaghian@bcit.ca
+version: 1.0.0
+date-released: 2026-12-20
+license: GPL-2.0-or-later
+keywords:
+  - rational representations
+  - Schur index
+  - finite simple groups
+  - tables of marks
+  - GAP

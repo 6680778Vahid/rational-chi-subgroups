@@ -1,0 +1,27 @@
+L4(4) chi_2 deg=84 ind=1 NONE (1 subtables)
+U4(4) chi_6 deg=52 ind=1 NONE (1 subtables)
+S4(9) chi_2 deg=41 ind=1 minH=9 [C9] theta=0 first=[ [ 9, "C9", 0 ], [ 15, "C15", 0 ], [ 15, "C15", 0 ], [ 24, "C24", 0 ], [ 24, "C24", 0 ], [ 30, "C30", 0 ] ] nsub=1
+S4(9) chi_3 deg=41 ind=1 minH=9 [C9] theta=0 first=[ [ 9, "C9", 0 ], [ 15, "C15", 0 ], [ 15, "C15", 0 ], [ 24, "C24", 0 ], [ 24, "C24", 0 ], [ 30, "C30", 0 ] ] nsub=1
+O7(3) chi_2 deg=78 ind=1 minH=48 [2xSymm(4)] theta=true first=[ [ 48, "2xSymm(4)", true ], [ 48, "2xSymm(4)", true ], [ 48, "2xSymm(4)", true ], [ 48, "2xSymm(4)", false ], [ 54, "9:6", false ], [ 96, "group6", true ] ] nsub=109
+O7(3) chi_3 deg=91 ind=1 minH=48 [2xSymm(4)] theta=false first=[ [ 48, "2xSymm(4)", false ], [ 56, "2^3:7", false ], [ 78, "13:6", false ], [ 96, "4.s4", true ], [ 96, "4^2:s3", false ], [ 144, "S4xS3", true ] ] nsub=109
+S6(3) chi_4 deg=78 ind=1 minH=48 [2xSymm(4)] theta=true first=[ [ 48, "2xSymm(4)", true ], [ 48, "2xSymm(4)", false ], [ 60, "A5", false ], [ 96, "group6", true ], [ 432, "3^2.2.S4", true ], [ 24192, "2xU3(3).2", true ] ] nsub=25
+U6(2) chi_2 deg=22 ind=1 minH=12 [S3x2] theta=true first=[ [ 12, "S3x2", true ], [ 12, "S3x2", true ], [ 14, "D14", false ], [ 16, "D16", true ], [ 16, "M11N2", true ], [ 24, "A6M5", true ] ] nsub=106
+L6(2) chi_2 deg=62 ind=1 minH=12 [S3x2] theta=true first=[ [ 12, "S3x2", true ], [ 14, "D14", true ], [ 42, "7:6", true ], [ 56, "2^3:7", false ], [ 96, "4.s4", true ], [ 168, "2^3.7.3", false ] ] nsub=57
+A14 chi_2 deg=13 ind=1 minH=7 [C7] theta=0 first=[ [ 7, "C7", 0 ], [ 12, "C12", 0 ], [ 13, "C13", 0 ], [ 13, "C13", 0 ], [ 20, "C20", 0 ], [ 24, "C24", 0 ] ] nsub=1
+A14 chi_3 deg=77 ind=1 NONE (1 subtables)
+A14 chi_4 deg=78 ind=1 NONE (1 subtables)
+S8(2) chi_2 deg=35 ind=1 minH=6 [C6] theta=0 first=[ [ 6, "C6", 0 ], [ 14, "C14", 0 ], [ 16, "D16", true ], [ 16, "M11N2", true ], [ 18, "C18", 0 ], [ 30, "C30", 0 ] ] nsub=81
+S8(2) chi_3 deg=51 ind=1 minH=18 [C18] theta=0 first=[ [ 18, "C18", 0 ], [ 18, "D18", true ], [ 24, "s4", true ], [ 30, "C30", 0 ], [ 48, "2xSymm(4)", true ], [ 48, "s2wrs3", true ] ] nsub=81
+S8(2) chi_4 deg=85 ind=1 minH=48 [s2wrs3] theta=true first=[ [ 48, "s2wrs3", true ], [ 120, "A6.2_1M3", false ], [ 136, "17:8", false ], [ 336, "L3(2).2", true ], [ 360, "A6", false ], [ 648, "3^3.S4", true ] ] nsub=81
+U5(3) chi_2 deg=60 ind=-1 NONE (1 subtables)
+U5(3) chi_3 deg=61 ind=1 minH=9 [C9] theta=0 first=[ [ 9, "C9", 0 ], [ 12, "C12", 0 ], [ 12, "C12", 0 ], [ 12, "C12", 0 ], [ 12, "C12", 0 ], [ 18, "C18", 0 ] ] nsub=1
+A15 chi_2 deg=14 ind=1 NONE (1 subtables)
+A15 chi_3 deg=90 ind=1 NONE (1 subtables)
+A15 chi_4 deg=91 ind=1 NONE (1 subtables)
+A16 chi_2 deg=15 ind=1 minH=8 [C8] theta=0 first=[ [ 8, "C8", 0 ], [ 12, "C12", 0 ], [ 14, "C14", 0 ], [ 15, "C15", 0 ], [ 15, "C15", 0 ], [ 30, "C30", 0 ] ] nsub=1
+Co2 chi_2 deg=23 ind=1 minH=6 [C6] theta=0 first=[ [ 6, "C6", 0 ], [ 8, "C8", 0 ], [ 12, "C12", 0 ], [ 12, "C12", 0 ], [ 14, "C14", 0 ], [ 15, "C15", 0 ] ] nsub=140
+Fi22 chi_2 deg=78 ind=1 minH=48 [2xSymm(4)] theta=true first=[ [ 48, "2xSymm(4)", true ], [ 48, "2xSymm(4)", true ], [ 48, "2xSymm(4)", true ], [ 48, "2.S4", false ], [ 48, "2xSymm(4)", false ], [ 54, "9:6", false ] ] nsub=183
+A17 chi_2 deg=16 ind=1 NONE (1 subtables)
+U7(2) chi_2 deg=42 ind=-1 NONE (1 subtables)
+A18 chi_2 deg=17 ind=1 minH=9 [C9] theta=0 first=[ [ 9, "C9", 0 ], [ 12, "C12", 0 ], [ 15, "C15", 0 ], [ 15, "C15", 0 ], [ 16, "C16", 0 ], [ 17, "C17", 0 ] ] nsub=1
+A19 chi_2 deg=18 ind=1 NONE (1 subtables)

@@ -1,0 +1,7 @@
+A14 [ 12, 2 ] deg=true best=[ "N(P_13)", 78, 1, 78 ]
+A14 [ 12, 1, 1 ] deg=true best=[ "Syl2(Young[ 6, 5, 3 ]&A_n)", 128, 4, 128 ]
+A15 [ 14, 1 ] deg=true best=[ "Syl2(Young[ 7, 5, 3 ]&A_n)", 128, 2, 128 ]
+A15 [ 13, 2 ] deg=true best=[ "Syl2(Young[ 7, 5, 3 ]&A_n)", 128, 3, 128 ]
+A15 [ 13, 1, 1 ] deg=true best=[ "Syl2(Young[ 7, 5, 3 ]&A_n)", 128, 3, 128 ]
+A17 [ 16, 1 ] deg=true best=[ "Syl2(Young[ 7, 7, 3 ]&A_n)", 256, 2, 256 ]
+A19 [ 18, 1 ] deg=true best=[ "N(P_17)", 272, 1, 272 ]
