@@ -3,7 +3,6 @@
 Code and data for the paper
 
 > V. Dabbaghian, *Computing rational representations of finite simple groups*
-> (submitted to Mathematics of Computation).
 
 For an irreducible character χ of a finite group G, a *rational χ-subgroup* is a
 subgroup H with a linear character θ of H, taking values ±1, such that
